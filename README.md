@@ -1,1 +1,94 @@
-# -skill-
+# 我的 Skill 工具箱（GitHub 同步）
+
+每个文件夹是一份使用说明：有什么用 / 怎么用 / 注意事项。聊天里直接说需求即可，不用记 skill 名。
+
+共 88 个 skill。
+
+- **ai-video-replica** — 参考视频复刻：逐镜生成拼装验货
+- **andrej-karpathy-perspective** — 名人思维视角：用该人物的思维框架分析问题
+- **anime-js** — Expert guidelines for building performant animations with An
+- **baoyu-article-illustrator** — 宝玉系列图文工具
+- **baoyu-comic** — 宝玉系列图文工具
+- **baoyu-compress-image** — 宝玉系列图文工具
+- **baoyu-cover-image** — 宝玉系列图文工具
+- **baoyu-diagram** — 宝玉系列图文工具
+- **baoyu-electron-extract** — 宝玉系列图文工具
+- **baoyu-format-markdown** — 宝玉系列图文工具
+- **baoyu-image-gen** — 宝玉系列图文工具
+- **baoyu-infographic** — 宝玉系列图文工具
+- **baoyu-markdown-to-html** — 宝玉系列图文工具
+- **baoyu-podcast-summary** — 宝玉系列图文工具
+- **baoyu-post-to-wechat** — 宝玉系列图文工具
+- **baoyu-post-to-weibo** — 宝玉系列图文工具
+- **baoyu-post-to-x** — 宝玉系列图文工具
+- **baoyu-slide-deck** — 宝玉系列图文工具
+- **baoyu-translate** — 宝玉系列图文工具
+- **baoyu-url-to-markdown** — 宝玉系列图文工具
+- **baoyu-wechat-summary** — 宝玉系列图文工具
+- **baoyu-xhs-images** — 宝玉系列图文工具
+- **baoyu-youtube-transcript** — 宝玉系列图文工具
+- **better-ui** — Polishes surfaces and icons with exact values for border rad
+- **brand-identity** — Brand identity sets from one brief - logo, typography and co
+- **concat-editing** — 用 Concat（开源剪映替代，jub0t/Concat）通过 MCP 做时间线剪辑：导入素材、切分拼接、标题字幕、关键
+- **deepseek** — Call the user's connected DeepSeek API from Muse when the us
+- **dimensional-drawing** — Make an Apple-style monochrome dimensional drawing of a UI c
+- **dimensional-drawing-motion** — Turn a finished dimensional drawing sheet into a ~10 s Apple
+- **douyin-dl** — >-
+- **douyin-open-cli** — 使用 douyin-open-cli 完成抖音开放平台扫码授权、作品列表与文本查询、收藏作品查询，以及 CLI 帮助和版
+- **elon-musk-perspective** — 名人思维视角：用该人物的思维框架分析问题
+- **emil-design-eng** — Build and polish UI motion and the invisible details that ma
+- **feynman-perspective** — 名人思维视角：用该人物的思维框架分析问题
+- **google-gemini** — 见工具箱卡片
+- **hallmark** — Design skill for websites and new pages that look designed, 
+- **hyperframes** — HyperFrames 视频制作（HTML 渲染成视频）
+- **hyperframes-cli** — HyperFrames 视频制作（HTML 渲染成视频）
+- **hyperframes-registry** — HyperFrames 视频制作（HTML 渲染成视频）
+- **identity_portrait_generation** — 见工具箱卡片
+- **ilya-sutskever-perspective** — 名人思维视角：用该人物的思维框架分析问题
+- **impeccable** — Use when the user wants to design, redesign, shape, critique
+- **improve-animations** — Review, audit, and fix motion that already exists, in a diff
+- **interface-design** — Craft-first interface design for dashboards, admin panels, S
+- **keeping-character-consistent** — 让同一个角色或对象在图片和视频里保持一致。Use when the user asks to generate a vi
+- **last30days** — Research the last 30 days; doctor diagnoses broken sources.
+- **lieflat-less-ai-tone** — 中文去AI味检测与改写
+- **long-video-continuity** — 用多条约10秒短视频拼接长视频，保证片段之间人物、场景、道具连贯。Use when the user asks to g
+- **media-use** — Get or make any media for a HyperFrames video - music, sound
+- **mrbeast-perspective** — 名人思维视角：用该人物的思维框架分析问题
+- **munger-perspective** — 名人思维视角：用该人物的思维框架分析问题
+- **muse-active-learning** — Muse 在任务卡住、结果不符，或准备降低标准、说做不到、请用户付费或补充信息时使用。先判断问题，技术问题先查记忆，缺少
+- **muse-video-prompt-skill** — Prompt engineering workflow skill for Muse built-in video ge
+- **naval-perspective** — 名人思维视角：用该人物的思维框架分析问题
+- **nuwa-skill** — |
+- **operable_space_building** — 见工具箱卡片
+- **paul-graham-perspective** — 名人思维视角：用该人物的思维框架分析问题
+- **product_pattern_mockup** — 见工具箱卡片
+- **prompt-optimizer** — Creates, optimizes, and iteratively refines agent prompts, s
+- **rea-video** — 参考视频拆解：切镜头/分音轨/分镜表
+- **reference_product_replication** — 见工具箱卡片
+- **reverse-any-video** — Rebuild any video file as an editable HyperFrames project - 
+- **screenshot_translation_image** — 见工具箱卡片
+- **seedance-20** — This skill should be used when creating, improving, or troub
+- **self-media-content-analytics** — 自媒体运营工具
+- **self-media-content-brief** — 自媒体运营工具
+- **self-media-content-delivery** — 自媒体运营工具
+- **self-media-content-strategy** — 自媒体运营工具
+- **self-media-content-workflow** — 自媒体运营工具
+- **self-media-platform-copywriting** — 自媒体运营工具
+- **self-media-short-video** — 自媒体运营工具
+- **self-media-trend-radar** — 自媒体运营工具
+- **self-media-video-publisher** — 自媒体运营工具
+- **self-media-wechat-publisher** — 自媒体运营工具
+- **short_video_production** — 见工具箱卡片
+- **stageshow** — Build faux product UI that looks like a real product, as a s
+- **steve-jobs-perspective** — 名人思维视角：用该人物的思维框架分析问题
+- **style-sampling** — Make a new episode in a proven video style - Collage Explain
+- **sun-yuchen-perspective** — 名人思维视角：用该人物的思维框架分析问题
+- **taleb-perspective** — 名人思维视角：用该人物的思维框架分析问题
+- **taste-skill** — >-
+- **trump-perspective** — 名人思维视角：用该人物的思维框架分析问题
+- **ui-ux-pro-max** — UI/UX design intelligence for web, mobile, and desktop. This
+- **vet_and_install_skills** — 见工具箱卡片
+- **video-subtitle-remover** — 去掉视频里烧进画面的硬字幕/文字水印（AI 修复填充），本地开源 VSR 运行。触发：去字幕、去掉字幕、擦除字幕、去水印
+- **x-mastery-mentor** — |
+- **zhang-yiming-perspective** — 名人思维视角：用该人物的思维框架分析问题
+- **zhangxuefeng-perspective** — 名人思维视角：用该人物的思维框架分析问题
